@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ismail Belkhiri — Developer & Designer</title>
+    <meta name="description" content="Ismail Belkhiri is a self-taught frontend developer and graphic designer from Morocco, building clean, responsive websites and interfaces with HTML, CSS and JavaScript.">
+    <meta name="theme-color" content="#1f242d">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="IMG/favicon.svg">
+    <link rel="alternate icon" href="IMG/favicon.ico">
+    <link rel="apple-touch-icon" href="IMG/apple-touch-icon.png">
+
+    <!-- Social preview (Open Graph / Twitter) -->
+    <link rel="canonical" href="https://YOURDOMAIN.com/">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://YOURDOMAIN.com/">
+    <meta property="og:title" content="Ismail Belkhiri — Developer & Designer">
+    <meta property="og:description" content="Self-taught frontend developer and graphic designer from Morocco, building clean, responsive websites and interfaces.">
+    <meta property="og:image" content="https://YOURDOMAIN.com/IMG/home1.png">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Ismail Belkhiri — Developer & Designer">
+    <meta name="twitter:description" content="Self-taught frontend developer and graphic designer from Morocco, building clean, responsive websites and interfaces.">
+    <meta name="twitter:image" content="https://YOURDOMAIN.com/IMG/home1.png">
+
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+    <div id="particles-js"></div>
+
+    <header class="header">
+        <a href="#home" class="logo-link">
+            <svg class="logo-svg" viewBox="0 0 180 52" xmlns="http://www.w3.org/2000/svg" aria-label="Ismail Belkhiri">
+                <defs>
+                    <linearGradient id="lg1" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#ffd900"/>
+                        <stop offset="100%" stop-color="#ffac00"/>
+                    </linearGradient>
+                    <linearGradient id="lg2" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#761cca"/>
+                        <stop offset="100%" stop-color="#9b4dda"/>
+                    </linearGradient>
+                    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+                        <feGaussianBlur stdDeviation="2" result="b"/>
+                        <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+                    </filter>
+                </defs>
+
+                <!-- Hexagon mark -->
+                <polygon points="26,4 46,15 46,37 26,48 6,37 6,15" fill="none" stroke="url(#lg1)" stroke-width="2" opacity="0.4"/>
+                <polygon points="26,9 41,17.5 41,34.5 26,43 11,34.5 11,17.5" fill="url(#lg2)" opacity="0.15"/>
+                <!-- Big I -->
+                <text x="18" y="36" font-family="Georgia,serif" font-size="26" font-weight="700" fill="url(#lg1)" filter="url(#glow)">I</text>
+                <!-- Big B -->
+                <text x="27" y="36" font-family="Georgia,serif" font-size="22" font-weight="700" fill="#fff">B</text>
+                <!-- slash divider -->
+                <line x1="54" y1="10" x2="54" y2="42" stroke="rgba(255,217,0,0.3)" stroke-width="1.2"/>
+                <!-- Name stack -->
+                <text x="63" y="24" font-family="'Poppins',sans-serif" font-size="14" font-weight="700" fill="#fff" letter-spacing="1.5">ISMAIL</text>
+                <text x="63" y="39" font-family="'Poppins',sans-serif" font-size="9.5" font-weight="400" fill="url(#lg1)" letter-spacing="3.5">BELKHIRI</text>
+            </svg>
+        </a>
+
+        <i class='bx bx-menu' id="menu-icon"></i>
+
+        <nav class="navbar">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#project">Project</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <button class="theme-toggle" id="theme-toggle" title="Toggle light/dark mode" aria-label="Toggle theme">
+            <i class='bx bx-sun icon-sun'></i>
+            <i class='bx bx-moon icon-moon'></i>
+        </button>
+    </header>
+ 
+    <section class="home" id="home">
+        <div class="home-content">
+            <h3> Hello, It's Me</h3>
+            <h1>Ismail Belkhiri</h1>
+            <h3>And I'm a <span id="bk_type"></span></h3>
+            <p>I'm a self-taught frontend developer with a real passion for building clean, responsive interfaces. Still early in my journey, but I put everything into every project — whether it's writing solid HTML &amp; CSS, adding life with JavaScript, or designing visuals that actually look good. My goal is to grow into a full-stack developer, and I'm working towards it every day.</p>
+
+            <div class="social-media">
+                <a href="https://www.linkedin.com/in/ismail-belkhiri-dev" target="_blank" rel="noopener" title="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+                <a href="https://mail.google.com/mail/?view=cm&to=ismail.belkhiri.dev@gmail.com" target="_blank" rel="noopener" title="Gmail"><i class='bx bxl-gmail'></i></a>
+                <a href="https://github.com/ismailbelkhiri-dev" target="_blank" rel="noopener" title="GitHub"><i class='bx bxl-github'></i></a>
+            </div>
+
+            <!-- Tech badges -->
+            <div class="home-badges">
+                <span class="badge"><i class='bx bxl-html5'></i> HTML</span>
+                <span class="badge"><i class='bx bxl-css3'></i> CSS</span>
+                <span class="badge"><i class='bx bxl-javascript'></i> JS</span>
+                <span class="badge"><i class='bx bxs-paint'></i> Design</span>
+                <span class="badge badge-available"><span class="pulse-dot"></span> Available for work</span>
+            </div>
+
+            <a href="IMG/ismail_belkhiri_cv.pdf" class="btn" download="ismail_belkhiri_cv.pdf">Download CV</a>
+        </div>
+
+        <div class="home-img">
+            <div class="img-frame">
+                <div class="img-ring img-ring-1"></div>
+                <div class="img-ring img-ring-2"></div>
+                <div class="img-glow"></div>
+                <img src="IMG/home1.png" alt="Ismail Belkhiri">
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="about-img">
+            <div class="about-img-frame">
+                <div class="about-img-badge"><i class='bx bx-code-alt'></i> Developer</div>
+                <div class="about-img-glow"></div>
+                <img src="IMG/home1.png" alt="Ismail Belkhiri">
+                <div class="about-img-tag"><span>1+ yr exp</span></div>
+            </div>
+        </div>
+
+        <div class="about-content">
+            <h2 class="heading"> About <span>Me</span></h2>
+            <h3>Frontend Developer & Graphic Designer</h3>
+
+            <!-- Stat counters -->
+            <div class="about-stats">
+                <div class="stat-item">
+                    <span class="stat-num" data-target="6">0</span><span class="stat-plus">+</span>
+                    <p>Projects Done</p>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-num" data-target="100">0</span><span class="stat-plus">+</span>
+                    <p>Coffee Cups</p>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-num" data-target="1">0</span><span class="stat-plus">+</span>
+                    <p>Years Exp.</p>
+                </div>
+            </div>
+
+            <!-- Tabs -->
+            <div class="about-tabs">
+                <button class="tab-btn active" data-tab="bio">Bio</button>
+                <button class="tab-btn" data-tab="skills">Skills</button>
+                <button class="tab-btn" data-tab="experience">Experience</button>
+            </div>
+
+            <!-- Bio tab -->
+            <div class="tab-content active" id="tab-bio">
+                <p>Hey, I'm <strong>Ismail BK</strong>, 25 — a self-taught frontend developer and graphic designer from Morocco. I started from zero, learned by doing, and I haven't stopped since. I love turning ideas into clean interfaces and I'm driven by a real hunger to keep growing — with full-stack development as my next goal.</p>
+                <a href="IMG/ismail_belkhiri_cv.pdf" class="btn" download="ismail_belkhiri_cv.pdf">Download CV</a>
+            </div>
+
+            <!-- Skills tab -->
+            <div class="tab-content" id="tab-skills">
+                <div class="skills-list">
+                    <div class="skill-item">
+                        <div class="skill-label"><span>HTML / CSS</span><span>80%</span></div>
+                        <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-label"><span>JavaScript</span><span>50%</span></div>
+                        <div class="skill-bar"><div class="skill-fill" data-width="50"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-label"><span>AI-Assisted Design</span><span>60%</span></div>
+                        <div class="skill-bar"><div class="skill-fill" data-width="60"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-label"><span>UI / UX</span><span>60%</span></div>
+                        <div class="skill-bar"><div class="skill-fill" data-width="60"></div></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Experience tab -->
+            <div class="tab-content" id="tab-experience">
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="tl-dot"></div>
+                        <div class="tl-body">
+                            <span class="tl-year">2026 – Present</span>
+                            <h4>Freelance Frontend Developer</h4>
+                            <p>Taking on real client projects — building responsive websites and landing pages, handling both the code and the look.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="tl-dot"></div>
+                        <div class="tl-body">
+                            <span class="tl-year">2025</span>
+                            <h4>Internship / Training Stage</h4>
+                            <p>Gained hands-on experience working in a professional environment, applying frontend skills on real-world tasks.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="tl-dot"></div>
+                        <div class="tl-body">
+                            <span class="tl-year">2024</span>
+                            <h4>Formation & Self-learning</h4>
+                            <p>Went through structured training in web development — built the foundations in HTML, CSS, JavaScript and design tools.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="services" id="services">
+        <h2 class="heading">What I <span>Offer</span></h2>
+        <p class="services-subtitle">Real skills, honest work — here's what I can do for you.</p>
+
+        <div class="services-container">
+
+            <div class="services-box">
+                <div class="services-icon-wrap">
+                    <i class='bx bxl-html5'></i>
+                </div>
+                <div class="services-tag">Most Requested</div>
+                <h3>Frontend Development</h3>
+                <p>I build clean, responsive websites from scratch using HTML, CSS and JavaScript. Every layout is mobile-friendly, fast-loading and made to look good on any screen — no templates, no shortcuts.</p>
+                <ul class="services-list">
+                    <li><i class='bx bx-check'></i> Responsive landing pages & portfolios</li>
+                    <li><i class='bx bx-check'></i> Interactive UI components</li>
+                    <li><i class='bx bx-check'></i> Cross-browser compatibility</li>
+                </ul>
+                <a href="#contact" class="btn">Let's Work</a>
+            </div>
+
+            <div class="services-box">
+                <div class="services-icon-wrap">
+                    <i class='bx bx-slider-alt'></i>
+                </div>
+                <h3>Interactive Components</h3>
+                <p>I build the dynamic pieces that make a site feel alive — sliders, modals, forms and other UI elements that respond smoothly to the user and just work.</p>
+                <ul class="services-list">
+                    <li><i class='bx bx-check'></i> Sliders & carousels</li>
+                    <li><i class='bx bx-check'></i> Modals & popups</li>
+                    <li><i class='bx bx-check'></i> Custom forms with validation</li>
+                </ul>
+                <a href="#contact" class="btn">Let's Work</a>
+            </div>
+
+            <div class="services-box">
+                <div class="services-icon-wrap">
+                    <i class='bx bx-wrench'></i>
+                </div>
+                <h3>Website Maintenance & Fixes</h3>
+                <p>I keep existing sites running smoothly — fixing bugs, updating content, and making small improvements so your site stays reliable over time.</p>
+                <ul class="services-list">
+                    <li><i class='bx bx-check'></i> Bug fixes & troubleshooting</li>
+                    <li><i class='bx bx-check'></i> Content & feature updates</li>
+                    <li><i class='bx bx-check'></i> Ongoing site improvements</li>
+                </ul>
+                <a href="#contact" class="btn">Let's Work</a>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="project" id="project">
+        <h2 class="heading">Latest <span>Project</span></h2>
+
+        <div class="project-container">
+
+            <div class="project-card">
+                <div class="project-card-img">
+                    <img src="IMG/portfolio1.JPG" alt="Portfolio Project 1">
+                    <div class="project-card-num">01</div>
+                </div>
+                <div class="project-card-body">
+                    <div class="project-card-tags">
+                        <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                    </div>
+                    <h4>Portfolio Website</h4>
+                    <p>My personal portfolio — designed and built from scratch to showcase my work, skills and identity as a frontend developer.</p>
+                    <a href="#" class="project-card-link" data-lightbox
+                       data-img="IMG/portfolio1.JPG" data-title="Portfolio Website"
+                       data-desc="My personal portfolio — designed and built from scratch to showcase my work, skills and identity as a frontend developer.">
+                        View Project <i class='bx bx-arrow-back bx-rotate-180'></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-card-img">
+                    <img src="IMG/portfolio2.JPG" alt="Portfolio Project 2">
+                    <div class="project-card-num">02</div>
+                </div>
+                <div class="project-card-body">
+                    <div class="project-card-tags">
+                        <span>UI/UX</span><span>CSS</span><span>JavaScript</span>
+                    </div>
+                    <h4>Task Manager App</h4>
+                    <p>A clean login interface for a task management application — focused on simplicity, user flow, and a modern dark aesthetic.</p>
+                    <a href="#" class="project-card-link" data-lightbox
+                       data-img="IMG/portfolio2.JPG" data-title="Task Manager App"
+                       data-desc="A clean login interface for a task management application — focused on simplicity, user flow, and a modern dark aesthetic.">
+                        View Project <i class='bx bx-arrow-back bx-rotate-180'></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-card-img">
+                    <img src="IMG/portfolio3.JPG" alt="Portfolio Project 3">
+                    <div class="project-card-num">03</div>
+                </div>
+                <div class="project-card-body">
+                    <div class="project-card-tags">
+                        <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                    </div>
+                    <h4>Bank Queue System</h4>
+                    <p>A digital queueing system for a bank — manages customer tickets and counter calls to cut wait times and keep service flowing smoothly.</p>
+                    <a href="#" class="project-card-link" data-lightbox
+                       data-img="IMG/portfolio3.JPG" data-title="Bank Queue System"
+                       data-desc="A digital queueing system for a bank — manages customer tickets and counter calls to cut wait times and keep service flowing smoothly.">
+                        View Project <i class='bx bx-arrow-back bx-rotate-180'></i>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Project Lightbox -->
+    <div class="lightbox-overlay" id="projectLightbox">
+        <div class="lightbox-box">
+            <button class="lightbox-close" id="lightboxClose" aria-label="Close">
+                <i class='bx bx-x'></i>
+            </button>
+            <img src="" alt="" class="lightbox-img" id="lightboxImg">
+            <div class="lightbox-info">
+                <h4 id="lightboxTitle"></h4>
+                <p id="lightboxDesc"></p>
+            </div>
+        </div>
+    </div>
+
+    <section class="contact" id="contact">
+        <div class="contact-bg-decoration">
+            <div class="contact-orb contact-orb-1"></div>
+            <div class="contact-orb contact-orb-2"></div>
+        </div>
+        <h2 class="heading">Contact <span>Me!</span></h2>
+        <p class="contact-subtitle">Have a project in mind? Let's build something amazing together.</p>
+
+        <div class="contact-wrapper">
+            <!-- Info Panel -->
+            <div class="contact-info-panel">
+
+                <div class="contact-identity">
+                    <div class="contact-avatar-sm">
+                        <img src="IMG/avatar-contact.png" alt="Ismail Belkhiri">
+                        <span class="ca-dot"></span>
+                    </div>
+                    <div>
+                        <h3>Ismail Belkhiri</h3>
+                        <p>Frontend Developer</p>
+                    </div>
+                </div>
+
+                <div class="contact-info-card">
+                    <div class="info-card-icon"><i class='bx bx-time-five'></i></div>
+                    <div class="info-card-text">
+                        <h4>Working Hours</h4>
+                        <p>All week · 8:30 AM – 12 PM</p>
+                    </div>
+                </div>
+                <div class="contact-info-card">
+                    <div class="info-card-icon"><i class='bx bx-phone-call'></i></div>
+                    <div class="info-card-text">
+                        <h4>Phone</h4>
+                        <p>+212 614 341 635</p>
+                    </div>
+                </div>
+                <div class="contact-info-card">
+                    <div class="info-card-icon"><i class='bx bxl-gmail'></i></div>
+                    <div class="info-card-text">
+                        <h4>Email</h4>
+                        <p>ismail.belkhiri.dev@gmail.com</p>
+                    </div>
+                </div>
+
+                <div class="contact-social-row">
+                    <a href="https://www.linkedin.com/in/ismail-belkhiri-dev" target="_blank" rel="noopener" class="cs-link" title="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+                    <a href="https://mail.google.com/mail/?view=cm&to=ismail.belkhiri.dev@gmail.com" target="_blank" rel="noopener" class="cs-link" title="Gmail"><i class='bx bxl-gmail'></i></a>
+                    <a href="https://github.com/ismailbelkhiri-dev" target="_blank" rel="noopener" class="cs-link" title="GitHub"><i class='bx bxl-github'></i></a>
+                </div>
+            </div>
+
+            <!-- Form -->
+            <div class="contact-form-panel">
+                <div id="form-success" class="form-success-msg" style="display:none;">
+                    <i class='bx bx-check-circle'></i>
+                    <h3>Message Sent!</h3>
+                    <p>Thanks for reaching out. I'll get back to you soon.</p>
+                </div>
+
+                <form id="contactForm" novalidate>
+                    <!-- honeypot: hidden from real visitors, bots tend to fill every field they find -->
+                    <input type="text" name="company" id="cf-company" class="hp-field" tabindex="-1" autocomplete="off">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <div class="input-wrap">
+                                <i class='bx bx-user'></i>
+                                <input type="text" id="cf-name" name="name" placeholder="Full Name" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <div class="input-wrap">
+                                <i class='bx bx-envelope'></i>
+                                <input type="email" id="cf-email" name="email" placeholder="Email Address" required>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <div class="input-wrap">
+                                <i class='bx bx-phone'></i>
+                                <input type="tel" id="cf-phone" name="phone" placeholder="Phone Number">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <div class="input-wrap">
+                                <i class='bx bx-edit'></i>
+                                <input type="text" id="cf-subject" name="title" placeholder="Subject" required>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-group full-width">
+                        <div class="input-wrap textarea-wrap">
+                            <i class='bx bx-message-detail'></i>
+                            <textarea id="cf-message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+                        </div>
+                    </div>
+                    <button type="submit" class="contact-btn" id="submitBtn">
+                        <span class="btn-text">Send Message</span>
+                        <span class="btn-loader" style="display:none;"><i class='bx bx-loader-alt bx-spin'></i></span>
+                        <i class='bx bx-send btn-icon'></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <svg viewBox="0 0 140 38" xmlns="http://www.w3.org/2000/svg" class="footer-logo">
+                    <defs>
+                        <linearGradient id="flg" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#ffd900"/>
+                            <stop offset="100%" stop-color="#ffac00"/>
+                        </linearGradient>
+                    </defs>
+                    <polygon points="20,2 34,10 34,26 20,34 6,26 6,10" fill="none" stroke="url(#flg)" stroke-width="1.5" opacity="0.5"/>
+                    <text x="14" y="26" font-family="Georgia,serif" font-size="18" font-weight="700" fill="url(#flg)">I</text>
+                    <text x="21" y="26" font-family="Georgia,serif" font-size="15" font-weight="700" fill="#fff">B</text>
+                    <line x1="42" y1="8" x2="42" y2="30" stroke="rgba(255,217,0,0.25)" stroke-width="1"/>
+                    <text x="50" y="18" font-family="'Poppins',sans-serif" font-size="10" font-weight="700" fill="#fff" letter-spacing="1">ISMAIL</text>
+                    <text x="50" y="29" font-family="'Poppins',sans-serif" font-size="7" font-weight="400" fill="url(#flg)" letter-spacing="2.5">BELKHIRI</text>
+                </svg>
+                <span class="footer-tagline">Frontend Developer · Morocco</span>
+            </div>
+
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#project">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <div class="footer-right">
+                <div class="footer-socials">
+                    <a href="https://www.linkedin.com/in/ismail-belkhiri-dev" target="_blank" rel="noopener"><i class='bx bxl-linkedin'></i></a>
+                    <a href="https://mail.google.com/mail/?view=cm&to=ismail.belkhiri.dev@gmail.com" target="_blank" rel="noopener"><i class='bx bxl-gmail'></i></a>
+                    <a href="https://github.com/ismailbelkhiri-dev" target="_blank" rel="noopener"><i class='bx bxl-github'></i></a>
+                </div>
+                <a href="#home" class="footer-top-btn" title="Back to top"><i class='bx bx-up-arrow-alt'></i></a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-line"></div>
+            <p>© 2026 Ismail Belkhiri — All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Third-party libraries used by JS/script.js -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+
+    <!-- Our own code -->
+    <script src="JS/script.js"></script>
+    <script src="particles.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
