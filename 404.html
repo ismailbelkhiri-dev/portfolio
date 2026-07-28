@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Not Found — Ismail Belkhiri</title>
+    <meta name="robots" content="noindex">
+    <link rel="icon" type="image/svg+xml" href="IMG/ismailbelkhiri-icon.svg">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="CSS/style.css">
+
+    <!-- Small extra styles just for this page, kept separate from the main
+         stylesheet since nothing else on the site needs them -->
+    <style>
+        .not-found {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 2rem;
+        }
+        .not-found h1 {
+            font-size: 8rem;
+            font-weight: 700;
+            background: linear-gradient(120deg, #ffd900 0%, #ffac00 35%, #a855f7 70%, #761cca 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .not-found p {
+            font-size: 1.6rem;
+            color: rgba(255,255,255,0.78);
+            max-width: 40rem;
+            margin: 1rem 0 2.4rem;
+        }
+        body.light-mode .not-found p {
+            color: #374151;
+        }
+    </style>
+</head>
+<body>
+    <div class="not-found">
+        <h1>404</h1>
+        <p>This page doesn't exist — it may have been moved or the link might be broken.</p>
+        <a href="/" class="btn">Back to Home</a>
+    </div>
+
+    <script>
+        // Match whatever theme the visitor had picked on the rest of the site
+        if (localStorage.getItem('theme') === 'light') {
+            document.body.classList.add('light-mode');
+        }
+    </script>
+</body>
+</html>

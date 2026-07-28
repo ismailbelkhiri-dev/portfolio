@@ -4,25 +4,46 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ismail Belkhiri — Developer & Designer</title>
-    <meta name="description" content="Ismail Belkhiri is a self-taught frontend developer and graphic designer from Morocco, building clean, responsive websites and interfaces with HTML, CSS and JavaScript.">
+    <meta name="description" content="Ismail Belkhiri — self-taught frontend developer and graphic designer from Morocco, building clean, responsive websites with HTML, CSS and JavaScript.">
     <meta name="theme-color" content="#1f242d">
 
+    <!-- Google Fonts: loaded here instead of via CSS @import so the browser can
+         start fetching it while it parses the HTML, instead of waiting for style.css -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
     <!-- Favicon -->
-    <link rel="icon" type="image/svg+xml" href="IMG/favicon.svg">
-    <link rel="alternate icon" href="IMG/favicon.ico">
-    <link rel="apple-touch-icon" href="IMG/apple-touch-icon.png">
+    <link rel="icon" type="image/svg+xml" href="IMG/ismailbelkhiri-icon.svg">
+    <link rel="alternate icon" href="IMG/ismailbelkhiri-icon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="IMG/ismailbelkhiri-logo.png">
 
     <!-- Social preview (Open Graph / Twitter) -->
-    <link rel="canonical" href="https://YOURDOMAIN.com/">
+    <link rel="canonical" href="https://ismailbelkhiri.me/">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://YOURDOMAIN.com/">
+    <meta property="og:url" content="https://ismailbelkhiri.me/">
     <meta property="og:title" content="Ismail Belkhiri — Developer & Designer">
     <meta property="og:description" content="Self-taught frontend developer and graphic designer from Morocco, building clean, responsive websites and interfaces.">
-    <meta property="og:image" content="https://YOURDOMAIN.com/IMG/home1.png">
+    <meta property="og:image" content="https://ismailbelkhiri.me/IMG/ismailbelkhiri.webp">
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="Ismail Belkhiri — Developer & Designer">
     <meta name="twitter:description" content="Self-taught frontend developer and graphic designer from Morocco, building clean, responsive websites and interfaces.">
-    <meta name="twitter:image" content="https://YOURDOMAIN.com/IMG/home1.png">
+    <meta name="twitter:image" content="https://ismailbelkhiri.me/IMG/ismailbelkhiri.webp">
+
+    <!-- Helps Google understand who this site belongs to -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Ismail Belkhiri",
+        "jobTitle": "Frontend Developer",
+        "url": "https://ismailbelkhiri.me/",
+        "sameAs": [
+            "https://www.linkedin.com/in/ismail-belkhiri-dev",
+            "https://github.com/ismailbelkhiri-dev"
+        ]
+    }
+    </script>
 
     <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
     <link rel="stylesheet" href="CSS/style.css">
@@ -63,9 +84,11 @@
             </svg>
         </a>
 
-        <i class='bx bx-menu' id="menu-icon"></i>
+        <button type="button" id="menu-icon" class="menu-icon" aria-label="Open menu" aria-expanded="false" aria-controls="navbar-menu">
+            <i class='bx bx-menu'></i>
+        </button>
 
-        <nav class="navbar">
+        <nav class="navbar" id="navbar-menu">
             <a href="#home" class="active">Home</a>
             <a href="#about">About</a>
             <a href="#services">Services</a>
@@ -81,15 +104,15 @@
  
     <section class="home" id="home">
         <div class="home-content">
-            <h3> Hello, It's Me</h3>
+            <p class="eyebrow">Hello, It's Me</p>
             <h1>Ismail Belkhiri</h1>
-            <h3>And I'm a <span id="bk_type"></span></h3>
-            <p>I'm a self-taught frontend developer with a real passion for building clean, responsive interfaces. Still early in my journey, but I put everything into every project — whether it's writing solid HTML &amp; CSS, adding life with JavaScript, or designing visuals that actually look good. My goal is to grow into a full-stack developer, and I'm working towards it every day.</p>
+            <p class="role-line">And I'm a <span id="bk_type"></span></p>
+            <p class="home-bio">I'm a self-taught frontend developer with a real passion for building clean, responsive interfaces. Still early in my journey, but I put everything into every project — whether it's writing solid HTML &amp; CSS, adding life with JavaScript, or designing visuals that actually look good. My goal is to grow into a full-stack developer, and I'm working towards it every day.</p>
 
             <div class="social-media">
-                <a href="https://www.linkedin.com/in/ismail-belkhiri-dev" target="_blank" rel="noopener" title="LinkedIn"><i class='bx bxl-linkedin'></i></a>
-                <a href="https://mail.google.com/mail/?view=cm&to=ismail.belkhiri.dev@gmail.com" target="_blank" rel="noopener" title="Gmail"><i class='bx bxl-gmail'></i></a>
-                <a href="https://github.com/ismailbelkhiri-dev" target="_blank" rel="noopener" title="GitHub"><i class='bx bxl-github'></i></a>
+                <a href="https://www.linkedin.com/in/ismail-belkhiri-dev" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+                <a href="https://mail.google.com/mail/?view=cm&to=ismail.belkhiri.dev@gmail.com" target="_blank" rel="noopener" title="Gmail" aria-label="Email"><i class='bx bxl-gmail'></i></a>
+                <a href="https://github.com/ismailbelkhiri-dev" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub"><i class='bx bxl-github'></i></a>
             </div>
 
             <!-- Tech badges -->
@@ -109,7 +132,7 @@
                 <div class="img-ring img-ring-1"></div>
                 <div class="img-ring img-ring-2"></div>
                 <div class="img-glow"></div>
-                <img src="IMG/home1.png" alt="Ismail Belkhiri">
+                <img src="IMG/ismailbelkhiri.webp" alt="Ismail Belkhiri">
             </div>
         </div>
     </section>
@@ -119,7 +142,7 @@
             <div class="about-img-frame">
                 <div class="about-img-badge"><i class='bx bx-code-alt'></i> Developer</div>
                 <div class="about-img-glow"></div>
-                <img src="IMG/home1.png" alt="Ismail Belkhiri">
+                <img src="IMG/ismailbelkhiri.webp" alt="Ismail Belkhiri">
                 <div class="about-img-tag"><span>1+ yr exp</span></div>
             </div>
         </div>
@@ -272,7 +295,7 @@
 
             <div class="project-card">
                 <div class="project-card-img">
-                    <img src="IMG/portfolio1.JPG" alt="Portfolio Project 1">
+                    <img src="IMG/portfolio1.webp" alt="Screenshot of my personal portfolio website homepage" loading="lazy">
                     <div class="project-card-num">01</div>
                 </div>
                 <div class="project-card-body">
@@ -282,7 +305,7 @@
                     <h4>Portfolio Website</h4>
                     <p>My personal portfolio — designed and built from scratch to showcase my work, skills and identity as a frontend developer.</p>
                     <a href="#" class="project-card-link" data-lightbox
-                       data-img="IMG/portfolio1.JPG" data-title="Portfolio Website"
+                       data-img="IMG/portfolio1.webp" data-title="Portfolio Website"
                        data-desc="My personal portfolio — designed and built from scratch to showcase my work, skills and identity as a frontend developer.">
                         View Project <i class='bx bx-arrow-back bx-rotate-180'></i>
                     </a>
@@ -291,7 +314,7 @@
 
             <div class="project-card">
                 <div class="project-card-img">
-                    <img src="IMG/portfolio2.JPG" alt="Portfolio Project 2">
+                    <img src="IMG/portfolio2.webp" alt="Screenshot of the task manager app login screen" loading="lazy">
                     <div class="project-card-num">02</div>
                 </div>
                 <div class="project-card-body">
@@ -301,7 +324,7 @@
                     <h4>Task Manager App</h4>
                     <p>A clean login interface for a task management application — focused on simplicity, user flow, and a modern dark aesthetic.</p>
                     <a href="#" class="project-card-link" data-lightbox
-                       data-img="IMG/portfolio2.JPG" data-title="Task Manager App"
+                       data-img="IMG/portfolio2.webp" data-title="Task Manager App"
                        data-desc="A clean login interface for a task management application — focused on simplicity, user flow, and a modern dark aesthetic.">
                         View Project <i class='bx bx-arrow-back bx-rotate-180'></i>
                     </a>
@@ -310,7 +333,7 @@
 
             <div class="project-card">
                 <div class="project-card-img">
-                    <img src="IMG/portfolio3.JPG" alt="Portfolio Project 3">
+                    <img src="IMG/portfolio3.webp" alt="Screenshot of the bank queue management system interface" loading="lazy">
                     <div class="project-card-num">03</div>
                 </div>
                 <div class="project-card-body">
@@ -320,7 +343,7 @@
                     <h4>Bank Queue System</h4>
                     <p>A digital queueing system for a bank — manages customer tickets and counter calls to cut wait times and keep service flowing smoothly.</p>
                     <a href="#" class="project-card-link" data-lightbox
-                       data-img="IMG/portfolio3.JPG" data-title="Bank Queue System"
+                       data-img="IMG/portfolio3.webp" data-title="Bank Queue System"
                        data-desc="A digital queueing system for a bank — manages customer tickets and counter calls to cut wait times and keep service flowing smoothly.">
                         View Project <i class='bx bx-arrow-back bx-rotate-180'></i>
                     </a>
@@ -331,7 +354,7 @@
     </section>
 
     <!-- Project Lightbox -->
-    <div class="lightbox-overlay" id="projectLightbox">
+    <div class="lightbox-overlay" id="projectLightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
         <div class="lightbox-box">
             <button class="lightbox-close" id="lightboxClose" aria-label="Close">
                 <i class='bx bx-x'></i>
@@ -358,7 +381,7 @@
 
                 <div class="contact-identity">
                     <div class="contact-avatar-sm">
-                        <img src="IMG/avatar-contact.png" alt="Ismail Belkhiri">
+                        <img src="IMG/ismailbelkhiri-avatar.webp" alt="Ismail Belkhiri">
                         <span class="ca-dot"></span>
                     </div>
                     <div>
@@ -390,9 +413,9 @@
                 </div>
 
                 <div class="contact-social-row">
-                    <a href="https://www.linkedin.com/in/ismail-belkhiri-dev" target="_blank" rel="noopener" class="cs-link" title="LinkedIn"><i class='bx bxl-linkedin'></i></a>
-                    <a href="https://mail.google.com/mail/?view=cm&to=ismail.belkhiri.dev@gmail.com" target="_blank" rel="noopener" class="cs-link" title="Gmail"><i class='bx bxl-gmail'></i></a>
-                    <a href="https://github.com/ismailbelkhiri-dev" target="_blank" rel="noopener" class="cs-link" title="GitHub"><i class='bx bxl-github'></i></a>
+                    <a href="https://www.linkedin.com/in/ismail-belkhiri-dev" target="_blank" rel="noopener" class="cs-link" title="LinkedIn" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+                    <a href="https://mail.google.com/mail/?view=cm&to=ismail.belkhiri.dev@gmail.com" target="_blank" rel="noopener" class="cs-link" title="Gmail" aria-label="Email"><i class='bx bxl-gmail'></i></a>
+                    <a href="https://github.com/ismailbelkhiri-dev" target="_blank" rel="noopener" class="cs-link" title="GitHub" aria-label="GitHub"><i class='bx bxl-github'></i></a>
                 </div>
             </div>
 
@@ -411,13 +434,13 @@
                         <div class="form-group">
                             <div class="input-wrap">
                                 <i class='bx bx-user'></i>
-                                <input type="text" id="cf-name" name="name" placeholder="Full Name" required>
+                                <input type="text" id="cf-name" name="name" placeholder="Full Name" aria-label="Full Name" required>
                             </div>
                         </div>
                         <div class="form-group">
                             <div class="input-wrap">
                                 <i class='bx bx-envelope'></i>
-                                <input type="email" id="cf-email" name="email" placeholder="Email Address" required>
+                                <input type="email" id="cf-email" name="email" placeholder="Email Address" aria-label="Email Address" required>
                             </div>
                         </div>
                     </div>
@@ -425,20 +448,20 @@
                         <div class="form-group">
                             <div class="input-wrap">
                                 <i class='bx bx-phone'></i>
-                                <input type="tel" id="cf-phone" name="phone" placeholder="Phone Number">
+                                <input type="tel" id="cf-phone" name="phone" placeholder="Phone Number" aria-label="Phone Number">
                             </div>
                         </div>
                         <div class="form-group">
                             <div class="input-wrap">
                                 <i class='bx bx-edit'></i>
-                                <input type="text" id="cf-subject" name="title" placeholder="Subject" required>
+                                <input type="text" id="cf-subject" name="title" placeholder="Subject" aria-label="Subject" required>
                             </div>
                         </div>
                     </div>
                     <div class="form-group full-width">
                         <div class="input-wrap textarea-wrap">
                             <i class='bx bx-message-detail'></i>
-                            <textarea id="cf-message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+                            <textarea id="cf-message" name="message" rows="5" placeholder="Tell me about your project..." aria-label="Your Message" required></textarea>
                         </div>
                     </div>
                     <button type="submit" class="contact-btn" id="submitBtn">
@@ -481,11 +504,11 @@
 
             <div class="footer-right">
                 <div class="footer-socials">
-                    <a href="https://www.linkedin.com/in/ismail-belkhiri-dev" target="_blank" rel="noopener"><i class='bx bxl-linkedin'></i></a>
-                    <a href="https://mail.google.com/mail/?view=cm&to=ismail.belkhiri.dev@gmail.com" target="_blank" rel="noopener"><i class='bx bxl-gmail'></i></a>
-                    <a href="https://github.com/ismailbelkhiri-dev" target="_blank" rel="noopener"><i class='bx bxl-github'></i></a>
+                    <a href="https://www.linkedin.com/in/ismail-belkhiri-dev" target="_blank" rel="noopener" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+                    <a href="https://mail.google.com/mail/?view=cm&to=ismail.belkhiri.dev@gmail.com" target="_blank" rel="noopener" aria-label="Email"><i class='bx bxl-gmail'></i></a>
+                    <a href="https://github.com/ismailbelkhiri-dev" target="_blank" rel="noopener" aria-label="GitHub"><i class='bx bxl-github'></i></a>
                 </div>
-                <a href="#home" class="footer-top-btn" title="Back to top"><i class='bx bx-up-arrow-alt'></i></a>
+                <a href="#home" class="footer-top-btn" title="Back to top" aria-label="Back to top"><i class='bx bx-up-arrow-alt'></i></a>
             </div>
         </div>
 
@@ -495,14 +518,15 @@
         </div>
     </footer>
 
-    <!-- Third-party libraries used by JS/script.js -->
+    <!-- Third-party libraries used by JS/script.js (version-pinned so a future
+         library update can't silently change how the site behaves) -->
     <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="https://unpkg.com/scrollreveal@4.0.9"></script>
     <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
 
     <!-- Our own code -->
+    <script src="JS/particles.js"></script>
+    <script src="JS/particles-init.js"></script>
     <script src="JS/script.js"></script>
-    <script src="particles.js"></script>
-    <script src="app.js"></script>
 </body>
 </html>

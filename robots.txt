@@ -1,4 +1,8 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://YOURDOMAIN.com/sitemap.xml
+# Keep crawlers out of non-content assets
+Disallow: /CSS/
+Disallow: /JS/
+
+Sitemap: https://ismailbelkhiri.me/sitemap.xml
