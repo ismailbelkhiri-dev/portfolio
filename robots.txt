@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Keep crawlers out of non-content assets
+Disallow: /CSS/
+Disallow: /JS/
+
+Sitemap: https://ismailbelkhiri.me/sitemap.xml
