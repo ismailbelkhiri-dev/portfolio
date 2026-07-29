@@ -151,8 +151,7 @@ if (typeof Typed !== 'undefined') {
         strings: ['<i>Frontend Developer.</i>'],
         typeSpeed: 90,
         backspeed: 150,
-        loop: true,
-        fadOut: true
+        loop: true
     });
 } else {
     // Typed.js didn't load — just show the plain text instead of an empty gap

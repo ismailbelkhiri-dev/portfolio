@@ -27,6 +27,7 @@ html{
 body{
     background: var(--bg-color);
     color: var(--text-color);
+    overflow-x: hidden;
 }
 
 section{
@@ -121,6 +122,13 @@ span{
     transform: scale(1.03);
 }
 
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 1.6rem;
+    flex-shrink: 0;
+}
+
 #menu-icon{
     font-size: 3.6rem;
     color: var(--text-color);
@@ -128,6 +136,7 @@ span{
     background: none;
     cursor: pointer;
     line-height: 1;
+    flex-shrink: 0;
 }
 
 .navbar a{
@@ -155,7 +164,6 @@ span{
     align-items: center;
     justify-content: center;
     font-size: 1.9rem;
-    margin-left: 2rem;
     transition: all 0.3s ease;
     flex-shrink: 0;
     position: relative;
@@ -1787,6 +1795,32 @@ body.light-mode .theme-toggle .icon-moon { opacity: 1; transform: rotate(0deg); 
     .header{
         padding: 2rem 3%;
     }
+    /* Nav collapses to the hamburger menu starting here (not just <=768px) so
+       tablets in the 769-991px range never try to fit the full nav row next
+       to the theme toggle, which is what was pushing the toggle off-screen
+       and forcing a horizontal scroll to reach it. */
+    #menu-icon{
+        display: block;
+    }
+    .navbar{
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        padding: 1rem 3%;
+        background: var(--bg-color);
+        border: .1rem solid rgba(0, 0, 0, .2);
+        box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .2);
+        display: none;
+    }
+    .navbar.active{
+        display: block;
+    }
+    .navbar a{
+        display: block;
+        font-size: 2rem;
+        margin: 3rem 0;
+    }
     section{
         padding: 10rem 3% 2rem;
     }
@@ -1812,27 +1846,12 @@ body.light-mode .theme-toggle .icon-moon { opacity: 1; transform: rotate(0deg); 
 }
 
 @media (max-width: 768px){
-    #menu-icon{
-        display: block;
+    .header {
+        padding: 1.4rem 3%;
     }
-    .navbar{
-        position: absolute;
-        top: 100%;
-        left: 0;
-        width: 100%;
-        padding: 1rem 3%;
-        background: var(--bg-color);
-        border: .1rem solid rgba(0, 0, 0, .2);
-        box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .2);
-        display: none;
-    }
-    .navbar.active{
-        display: block;
-    }
-    .navbar a{
-        display: block;
-        font-size: 2rem;
-        margin: 3rem 0;
+    .logo-svg {
+        width: 140px;
+        height: 40px;
     }
     .home{
         flex-direction: column;
@@ -1892,6 +1911,13 @@ body.light-mode .theme-toggle .icon-moon { opacity: 1; transform: rotate(0deg); 
     html{
         font-size: 50%;
     }
+    .header {
+        padding: 1.2rem 3%;
+    }
+    .logo-svg {
+        width: 118px;
+        height: 34px;
+    }
 }
 
 @media (max-width: 365px){
@@ -1924,8 +1950,6 @@ body.light-mode {
     background: #eef1fa;
     color: var(--text-color);
 }
-
-body.light-mode body { background: #eef1fa; }
 
 /* Headings — strong dark, not washed out */
 body.light-mode h1,
